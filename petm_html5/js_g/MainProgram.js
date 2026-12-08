@@ -2219,13 +2219,15 @@ if (c == 87) {
     2500
   );
 }
-// X：スイクウを生成
+// X：スイクウを約6分の1の確率で生成
 if (c == 88) {
-  this.wSet$3(
-    Math.imul(n2, 32),
-    Math.imul(n3, 32),
-    2400
-  );
+  if (this.ranInt$1(6) == 0) {
+    this.wSet$3(
+      Math.imul(n2, 32),
+      Math.imul(n3, 32),
+      2400
+    );
+  }
 }
 //追加ここまで
 if ((c == 85)) {
